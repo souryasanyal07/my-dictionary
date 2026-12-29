@@ -1,0 +1,120 @@
+{
+  "meta": {
+    "version": "1.1.0",
+    "exportedAt": "2026-12-29T14:24:16.090Z",
+    "exportedUsing": "Requestly API Client"
+  },
+  "records": [
+    {
+      "id": "9f3eb0ac-59e3-4455-95d8-53a01d44b569",
+      "name": "Valid word - book",
+      "description": "",
+      "type": "api",
+      "parentId": "cf70518f-5a92-4944-8f68-f8f8dea3ab7e",
+      "deleted": false,
+      "data": {
+        "type": "http",
+        "request": {
+          "overriddenSecrets": [],
+          "overrideSalt": "",
+          "url": "https://api.dictionaryapi.dev/api/v2/entries/en/book",
+          "method": "GET",
+          "headers": [],
+          "queryParams": [],
+          "pathVariables": [],
+          "body": {
+            "contentType": "none"
+          },
+          "contentType": "none"
+        },
+        "auth": {
+          "type": "inherit"
+        },
+        "scripts": {
+          "postResponse": "// **********************************************\n// Use JavaScript to visualize responses: https://docs.requestly.com/general/api-client/scripts\n// **********************************************\nrq.test(\"Word is found\", () => {\n  rq.response.to.have.status(200);\n});"
+        }
+      },
+      "rank": "a0"
+    },
+    {
+      "id": "cf70518f-5a92-4944-8f68-f8f8dea3ab7e",
+      "name": "Dictionary",
+      "description": "",
+      "type": "collection",
+      "parentId": null,
+      "deleted": false,
+      "data": {
+        "auth": {
+          "type": "inherit"
+        },
+        "overriddenSecrets": [],
+        "overrideSalt": ""
+      },
+      "rank": "a2"
+    },
+    {
+      "id": "6d1f1b6d-f839-42fb-8af8-325eca566d07",
+      "name": "Valid word - table",
+      "description": "",
+      "type": "api",
+      "parentId": "cf70518f-5a92-4944-8f68-f8f8dea3ab7e",
+      "deleted": false,
+      "data": {
+        "type": "http",
+        "request": {
+          "overriddenSecrets": [],
+          "overrideSalt": "",
+          "url": "https://api.dictionaryapi.dev/api/v2/entries/en/table",
+          "method": "GET",
+          "headers": [],
+          "queryParams": [],
+          "pathVariables": [],
+          "body": {
+            "contentType": "none"
+          },
+          "contentType": "none"
+        },
+        "auth": {
+          "type": "inherit"
+        },
+        "scripts": {
+          "postResponse": "// **********************************************\n// Use JavaScript to visualize responses: https://docs.requestly.com/general/api-client/scripts\n// **********************************************\nrq.test(\"Word is found\", () => {\n  rq.response.to.have.status(200);\n});"
+        }
+      },
+      "rank": "a1"
+    },
+    {
+      "id": "c357c134-1bac-45b2-9c6d-1d701b44e7a6",
+      "name": "Invalid word - asdfgh",
+      "description": "",
+      "type": "api",
+      "parentId": "cf70518f-5a92-4944-8f68-f8f8dea3ab7e",
+      "deleted": false,
+      "data": {
+        "type": "http",
+        "request": {
+          "overriddenSecrets": [],
+          "overrideSalt": "",
+          "url": "https://api.dictionaryapi.dev/api/v2/entries/en/asdfgh",
+          "method": "GET",
+          "headers": [],
+          "queryParams": [],
+          "pathVariables": [],
+          "body": {
+            "contentType": "none"
+          },
+          "contentType": "none"
+        },
+        "auth": {
+          "type": "inherit"
+        },
+        "scripts": {
+          "postResponse": "// **********************************************\n// Use JavaScript to visualize responses: https://docs.requestly.com/general/api-client/scripts\n// **********************************************\nrq.test(\"Word is not found\", () => {\n  rq.response.to.have.status(404);\n});"
+        }
+      },
+      "rank": "a2"
+    }
+  ],
+  "environments": [],
+  "packages": []
+}
