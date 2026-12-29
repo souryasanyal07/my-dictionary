@@ -9,5 +9,6 @@ This is a simple web app that shows the type and meaning of any English word
 
 ## API Testing
 **Tool:** Requestly API Client
+**API tests:** [Dictionary.requestly.json](Dictionary.requestly.json)
 
 **Base URL:** `https://api.dictionaryapi.dev`
